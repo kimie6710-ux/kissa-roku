@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>純喫茶ロク — 昭和の記録帳</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Dela+Gothic+One&family=Kaisei+Decol:wght@400;500;700&family=RocknRoll+One&family=Shippori+Mincho:wght@400;500;700;800&family=Yusei+Magic&family=Caveat:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css?v=22" />
+</head>
+<body data-cover="classic">
+
+  <!-- ====== INTRO SCREEN ====== -->
+  <section id="intro-screen" class="screen active">
+
+    <!-- Ambient background particles -->
+    <div class="intro-particles" aria-hidden="true">
+      <span class="pt pt1"></span><span class="pt pt2"></span>
+      <span class="pt pt3"></span><span class="pt pt4"></span>
+      <span class="pt pt5"></span><span class="pt pt6"></span>
+      <span class="pt pt7"></span><span class="pt pt8"></span>
+    </div>
+
+    <!-- Phase 1: Atmospheric cup stage -->
+    <div class="intro-atmosphere" aria-hidden="true">
+      <div class="atm-cup-wrap">
+        <svg class="atm-cup" viewBox="0 0 140 160" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <path d="M30 56 L34 120 Q34 128 42 128 L96 128 Q104 128 104 120 L110 56 Z"
+            fill="#fff8e7" stroke="#1a1410" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M104 72 Q132 72 132 96 Q132 120 104 116"
+            stroke="#1a1410" stroke-width="5" stroke-linecap="round"/>
+          <ellipse cx="70" cy="56" rx="42" ry="8" fill="#1a1410"/>
+          <ellipse cx="70" cy="134" rx="56" ry="12"
+            fill="#fff8e7" stroke="#1a1410" stroke-width="4"/>
+          <ellipse cx="70" cy="134" rx="38" ry="7.5"
+            fill="none" stroke="#1a1410" stroke-width="3"/>
+        </svg>
+        <!-- Animated steam paths -->
+        <svg class="atm-steam" viewBox="0 0 140 80" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <path class="steam-line s1" d="M42 60 Q36 40 42 20 Q48 4 42 -10"
+            stroke="#fff8e7" stroke-width="2.4" stroke-linecap="round"/>
+          <path class="steam-line s2" d="M70 60 Q64 36 70 16 Q76 -2 70 -16"
+            stroke="#fff8e7" stroke-width="2.8" stroke-linecap="round"/>
+          <path class="steam-line s3" d="M98 60 Q104 38 98 18 Q92 2 98 -12"
+            stroke="#fff8e7" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Phase 2-4: Main title card -->
+    <div class="intro-card">
+      <!-- Stamp: 記録中 -->
+      <div class="intro-stamp-badge">
+        <span class="sb-line"></span>
+        <span class="sb-text">記 録 中</span>
+        <span class="sb-line"></span>
+      </div>
+
+      <!-- Title -->
+      <div class="intro-title-block">
+        <div class="intro-row-1">
+          <span class="ic ic1">純</span><span class="ic ic2">喫</span><span class="ic ic3">茶</span>
+        </div>
+        <div class="intro-row-2">
+          <span class="ic ic4">ロ</span><span class="ic ic5">ク</span>
+        </div>
+      </div>
+
+      <!-- Animated underline -->
+      <div class="intro-underline-wrap">
+        <svg viewBox="0 0 400 18" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="u-path" d="M4 12 Q100 4 200 10 Q300 16 396 8"
+            fill="none" stroke="#c8a349" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- Floating deco stamps -->
+      <div class="intro-decos">
+        <div class="intro-deco deco-a">KISSATEN<br/>JOURNAL</div>
+        <div class="intro-deco deco-b">昭和<br/>の味</div>
+        <div class="intro-deco deco-c">EST.<br/>SHOWA</div>
+        <div class="intro-deco deco-d">記録<br/>手帖</div>
+      </div>
+
+      <!-- Tagline -->
+      <div class="intro-tagline">
+        <span class="tl-dash">—</span>
+        <span class="tl-text">いちど行ったら、忘れない</span>
+        <span class="tl-dash">—</span>
+      </div>
+
+      <!-- Pen illustration -->
+      <div class="intro-pen-wrap" aria-hidden="true">
+        <svg class="intro-pen" viewBox="0 0 52 200" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <defs>
+            <linearGradient id="penBodyG" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#4a2818"/>
+              <stop offset="0.5" stop-color="#2a1810"/>
+              <stop offset="1" stop-color="#1a0d08"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="26" cy="9" rx="10" ry="4" fill="#c8a349" stroke="#1a1410" stroke-width="1"/>
+          <path d="M16 9 L36 9 L37 65 L15 65 Z" fill="url(#penBodyG)" stroke="#1a1410" stroke-width="1.2"/>
+          <rect x="15" y="57" width="22" height="3" fill="#c8a349"/>
+          <rect x="15" y="62" width="22" height="2" fill="#c8a349"/>
+          <path d="M33 12 Q36 13 36 18 L36 54 Q36 58 33 56 Z" fill="#c8a349" stroke="#1a1410" stroke-width="0.8"/>
+          <path d="M16 65 L36 65 L34 168 L18 168 Z" fill="url(#penBodyG)" stroke="#1a1410" stroke-width="1.2"/>
+          <rect x="20" y="162" width="14" height="4" fill="#c8a349"/>
+          <path d="M18 168 L34 168 L32 182 L26 195 L20 182 Z"
+            fill="#c8a349" stroke="#1a1410" stroke-width="1.4" stroke-linejoin="round"/>
+          <line x1="26" y1="173" x2="26" y2="192" stroke="#1a1410" stroke-width="1"/>
+          <circle cx="26" cy="175" r="1.6" fill="#1a1410"/>
+          <path d="M17 67 L17 160" stroke="rgba(255,255,255,0.18)" stroke-width="1.4"/>
+        </svg>
+      </div>
+
+      <!-- Ink drop -->
+      <div class="intro-inkdrop" aria-hidden="true">
+        <svg viewBox="0 0 24 32" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2 Q16 14 20 22 Q20 30 12 30 Q4 30 4 22 Q8 14 12 2 Z" fill="#1a1410"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Sub copy -->
+    <div class="intro-meta">
+      <span class="im-dash">—</span>
+      <span class="im-copy">KISSATEN &nbsp; JOURNAL &nbsp; 昭和の味を綴じる手帖</span>
+      <span class="im-dash">—</span>
+    </div>
+
+    <!-- Actions -->
+    <div class="intro-actions">
+      <button class="btn-intro-open" id="btn-open-intro">◆ 帳面をひらく ◆</button>
+      <button class="intro-skip" id="btn-skip-intro">スキップ ▸</button>
+    </div>
+
+  </section>
+
+  <!-- ====== COVER SCREEN ====== -->
+  <section id="cover-screen" class="screen">
+
+    <div class="coffee-meter" id="coffee-meter">
+      <div class="coffee-meter-cup">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 9 L6 17 Q6 19 8 19 L15 19 Q17 19 17 17 L18 9 Z" fill="none" stroke="#c8a349" stroke-width="1.4"/>
+          <path d="M17 11 Q20 11 20 14 Q20 17 17 16" fill="none" stroke="#c8a349" stroke-width="1.4"/>
+          <ellipse cx="11.5" cy="9" rx="6.5" ry="1.8" fill="#c8a349" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="coffee-meter-fill-bar">
+        <div class="coffee-meter-pip" data-idx="0"></div>
+        <div class="coffee-meter-pip" data-idx="1"></div>
+        <div class="coffee-meter-pip" data-idx="2"></div>
+        <div class="coffee-meter-pip" data-idx="3"></div>
+        <div class="coffee-meter-pip" data-idx="4"></div>
+      </div>
+      <span class="coffee-meter-label">0 軒</span>
+    </div>
+
+    <div class="book">
+      <div class="book-spine"></div>
+
+      <!-- CLASSIC / 珈琲 -->
+      <div class="cover-face face-classic">
+        <div class="frame-ornate">
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+          <header class="cover-top">
+            <span class="tag mini">昭和の味</span>
+            <span class="tag mini alt">純喫茶</span>
+          </header>
+          <div class="cover-stage stage-classic">
+            <div class="side-v left"><span>コーヒー</span></div>
+            <div class="side-v right"><span>専門店</span></div>
+            <div class="cover-title-group">
+              <div class="display-kana">珈琲</div>
+              <div class="display-sub">COFFEE &amp; MORE</div>
+            </div>
+            <div class="cover-illust" data-ill="coffee"></div>
+          </div>
+          <footer class="cover-bottom">
+            <div class="trademark">
+              <div class="tm-top">純喫茶</div>
+              <div class="tm-main">ロク</div>
+              <div class="tm-bot">TRADE<span>◆</span>MARK</div>
+            </div>
+            <div class="cover-meta">
+              <span class="meta-small">記録手帖</span>
+              <span class="meta-small en">EST. 昭和元年</span>
+              <span class="meta-small alt">No. 001</span>
+            </div>
+          </footer>
+        </div>
+      </div>
+
+      <!-- CREAM SODA -->
+      <div class="cover-face face-cream-soda">
+        <div class="frame-ornate dark-frame">
+          <header class="cover-top">
+            <span class="tag mini">昭和の味</span>
+            <span class="tag mini alt">純喫茶</span>
+          </header>
+          <div class="cover-stage stage-cream-soda">
+            <div class="split-bg"><div class="split-teal"></div><div class="split-red"></div></div>
+            <div class="side-v left white"><span>ジュース</span></div>
+            <div class="side-v right white"><span>ミックス</span></div>
+            <div class="side-v right small-v"><span>あの頃の思い出味</span></div>
+            <div class="cover-title-group top-anchor">
+              <div class="display-kana kana-navy">クリームソーダ</div>
+            </div>
+            <div class="cover-illust big" data-ill="cream-soda"></div>
+          </div>
+          <footer class="cover-bottom">
+            <div class="trademark tm-navy">
+              <div class="tm-top">純喫茶</div>
+              <div class="tm-main">ロク</div>
+              <div class="tm-bot">昭和の味</div>
+            </div>
+            <div class="cover-meta">
+              <span class="meta-small">写真はイメージです</span>
+              <span class="meta-small en">TRADE MARK</span>
+            </div>
+          </footer>
+        </div>
+      </div>
+
+      <!-- NAPOLITAN -->
+      <div class="cover-face face-napolitan">
+        <div class="frame-ornate dark-frame gold-on-cream">
+          <header class="cover-top">
+            <span class="tag mini">昔ながらの</span>
+            <span class="tag mini alt">洋食喫茶</span>
+          </header>
+          <div class="cover-stage stage-napolitan">
+            <div class="split-bg napo"><div class="split-red full"></div></div>
+            <div class="side-v left white"><span>スパゲティ</span></div>
+            <div class="side-v right white"><span>鉄板の上で</span></div>
+            <div class="cover-title-group top-anchor">
+              <div class="display-kana kana-cream">ナポリタン</div>
+            </div>
+            <div class="cover-illust big" data-ill="napolitan"></div>
+          </div>
+          <footer class="cover-bottom">
+            <div class="trademark">
+              <div class="tm-top">純喫茶</div>
+              <div class="tm-main">ロク</div>
+              <div class="tm-bot">洋食堂</div>
+            </div>
+            <div class="cover-meta">
+              <span class="meta-small">大盛り無料</span>
+              <span class="meta-small en">SINCE SHOWA</span>
+            </div>
+          </footer>
+        </div>
+      </div>
+
+      <!-- PUDDING -->
+      <div class="cover-face face-pudding">
+        <div class="frame-ornate dark-frame">
+          <header class="cover-top">
+            <span class="tag mini">懐かしの</span>
+            <span class="tag mini alt">甘味</span>
+          </header>
+          <div class="cover-stage stage-pudding">
+            <div class="split-bg pudding"></div>
+            <div class="side-v left white"><span>カスタード</span></div>
+            <div class="side-v right white"><span>カラメル</span></div>
+            <div class="cover-title-group top-anchor">
+              <div class="display-kana kana-dark">プリン</div>
+              <div class="display-sub-kana">固めの昭和プリン</div>
+            </div>
+            <div class="cover-illust big" data-ill="pudding"></div>
+          </div>
+          <footer class="cover-bottom">
+            <div class="trademark tm-brown">
+              <div class="tm-top">純喫茶</div>
+              <div class="tm-main">ロク</div>
+              <div class="tm-bot">甘味処</div>
+            </div>
+            <div class="cover-meta">
+              <span class="meta-small">一日二十食限定</span>
+              <span class="meta-small en">HANDMADE</span>
+            </div>
+          </footer>
+        </div>
+      </div>
+
+      <!-- MORNING -->
+      <div class="cover-face face-morning">
+        <div class="frame-ornate dark-frame">
+          <header class="cover-top">
+            <span class="tag mini">朝の喫茶</span>
+            <span class="tag mini alt">モーニング</span>
+          </header>
+          <div class="cover-stage stage-morning">
+            <div class="split-bg morning"></div>
+            <div class="side-v left white"><span>トースト</span></div>
+            <div class="side-v right white"><span>ゆで玉子</span></div>
+            <div class="cover-title-group top-anchor">
+              <div class="display-kana kana-cream">モーニング</div>
+              <div class="display-sub-kana">午前十一時まで</div>
+            </div>
+            <div class="cover-illust big" data-ill="toast"></div>
+          </div>
+          <footer class="cover-bottom">
+            <div class="trademark">
+              <div class="tm-top">純喫茶</div>
+              <div class="tm-main">ロク</div>
+              <div class="tm-bot">朝の顔</div>
+            </div>
+            <div class="cover-meta">
+              <span class="meta-small">珈琲おかわり無料</span>
+              <span class="meta-small en">MORNING SET</span>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div><!-- .book -->
+
+    <!-- Fortune coin — floating in cover screen empty space -->
+    <button class="fortune-coin-btn" id="btn-fortune" title="珈琲占い">
+      <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" fill="none">
+        <circle cx="22" cy="22" r="20" fill="#c8a349" stroke="#8b6b2b" stroke-width="1.5"/>
+        <circle cx="22" cy="22" r="16" fill="none" stroke="#8b6b2b" stroke-width="1"/>
+        <circle cx="22" cy="22" r="7" fill="none" stroke="#8b6b2b" stroke-width="1.2"/>
+        <text x="22" y="19" text-anchor="middle" font-family="serif" font-size="6" fill="#5a3800" font-weight="700">珈琲</text>
+        <text x="22" y="27" text-anchor="middle" font-family="serif" font-size="6" fill="#5a3800" font-weight="700">占い</text>
+      </svg>
+      <span class="fortune-coin-label">珈琲おみくじ</span>
+    </button>
+
+    <div class="cover-actions">
+      <button class="btn-primary" id="btn-open-book">◆ 帳面をひらく ◆</button>
+      <button class="btn-ghost" id="btn-change-cover">カバー選び</button>
+    </div>
+
+    <div class="cover-picker" id="cover-picker" hidden>
+      <div class="picker-inner">
+        <div class="picker-head">
+          <span class="picker-dash">—</span>
+          <h3>COVER &nbsp; カバーを選ぶ &nbsp; COVER</h3>
+          <span class="picker-dash">—</span>
+        </div>
+        <div class="picker-grid">
+          <button class="picker-item" data-cover="classic">
+            <div class="cover-thumb thumb-classic">
+              <div class="thumb-label">珈琲</div>
+              <svg class="thumb-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 13 L10 24 Q10 26 13 26 L20 26 Q23 26 23 24 L24 13Z" fill="#fff8e7" stroke="#1a1410" stroke-width="1.5"/>
+                <ellipse cx="16" cy="13" rx="7.5" ry="2.2" fill="#4a2818"/>
+                <path d="M23 16 Q29 16 29 19 Q29 23 23 22" stroke="#1a1410" stroke-width="1.5" fill="none"/>
+              </svg>
+            </div>
+            <span>珈琲 / CLASSIC</span>
+          </button>
+          <button class="picker-item" data-cover="cream-soda">
+            <div class="cover-thumb thumb-cream-soda">
+              <div class="thumb-label">ソーダ</div>
+              <svg class="thumb-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 12 L8 26 L24 26 L22 12Z" fill="#3fa095" stroke="#1a1410" stroke-width="1.5"/>
+                <circle cx="14" cy="19" r="1.5" fill="#fff8e7" opacity="0.6"/>
+                <circle cx="19" cy="16" r="1.2" fill="#fff8e7" opacity="0.5"/>
+                <circle cx="16" cy="9" r="2.5" fill="#c43f2a" stroke="#1a1410" stroke-width="1"/>
+              </svg>
+            </div>
+            <span>クリームソーダ</span>
+          </button>
+          <button class="picker-item" data-cover="napolitan">
+            <div class="cover-thumb thumb-napolitan">
+              <div class="thumb-label thumb-label-light">洋食</div>
+              <svg class="thumb-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="16" cy="22" rx="10" ry="3" fill="#fff8e7" stroke="#1a1410" stroke-width="1.5"/>
+                <path d="M10 10 Q13 14 10 18 M16 9 Q19 13 16 18 M22 10 Q19 14 22 18" stroke="#fff8e7" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span>ナポリタン</span>
+          </button>
+          <button class="picker-item" data-cover="pudding">
+            <div class="cover-thumb thumb-pudding">
+              <div class="thumb-label">プリン</div>
+              <svg class="thumb-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 22 Q9 28 16 28 Q23 28 23 22 Q23 15 16 14 Q9 15 9 22Z" fill="#c8a349" stroke="#1a1410" stroke-width="1.5"/>
+                <ellipse cx="16" cy="28" rx="8" ry="2" fill="#a87832" opacity="0.5"/>
+                <circle cx="19" cy="12" r="2.5" fill="#c43f2a" stroke="#1a1410" stroke-width="1"/>
+              </svg>
+            </div>
+            <span>プリン</span>
+          </button>
+          <button class="picker-item" data-cover="morning">
+            <div class="cover-thumb thumb-morning">
+              <div class="thumb-label">朝食</div>
+              <svg class="thumb-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="12" width="16" height="14" rx="2" fill="#fff8e7" stroke="#1a1410" stroke-width="1.5"/>
+                <circle cx="16" cy="19" r="4" fill="#f5d668" stroke="#1a1410" stroke-width="1.2"/>
+                <circle cx="16" cy="19" r="2" fill="#e8a320" opacity="0.8"/>
+              </svg>
+            </div>
+            <span>モーニング</span>
+          </button>
+        </div>
+        <button class="btn-ghost" id="btn-close-picker">とじる</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ZINE SCREEN ====== -->
+  <section id="zine-screen" class="screen">
+    <header class="zine-header">
+      <button class="icon-btn" id="btn-back-cover" title="表紙に戻る">◀</button>
+      <div class="zine-logo-wrap">
+        <div class="zine-logo-kana">純喫茶</div>
+        <h1 class="zine-logo">ロク</h1>
+        <div class="zine-logo-en">KISSATEN&nbsp;·&nbsp;JOURNAL</div>
+      </div>
+      <div class="zine-header-right">
+        <button class="icon-btn" id="btn-add-entry" title="新しい記録">＋</button>
+        <button class="icon-btn" id="btn-index" title="目次">☰</button>
+      </div>
+    </header>
+
+    <div class="zine-stage">
+      <button class="flip-btn flip-prev" id="btn-prev" aria-label="前のページ">‹</button>
+      <div class="zine-book" id="zine-book"></div>
+      <button class="flip-btn flip-next" id="btn-next" aria-label="次のページ">›</button>
+    </div>
+
+    <div class="zine-footer">
+      <span class="footer-dash">—</span>
+      <span id="page-indicator">— / —</span>
+      <span class="footer-dash">—</span>
+    </div>
+  </section>
+
+  <!-- ====== TOC DRAWER ====== -->
+  <aside id="toc-drawer" class="drawer" hidden>
+    <div class="drawer-inner">
+      <div class="drawer-head">
+        <span class="drawer-dash">—</span>
+        <h2>お品書き</h2>
+        <span class="drawer-dash">—</span>
+      </div>
+      <div class="drawer-sub">MENU — INDEX</div>
+      <ul id="toc-list"></ul>
+      <button class="btn-ghost" id="btn-close-toc">とじる</button>
+    </div>
+  </aside>
+
+  <!-- ====== EDITOR MODAL ====== -->
+  <div id="editor" class="modal" hidden>
+    <div class="modal-inner editor-inner">
+      <div class="editor-header">
+        <div>
+          <h2 id="editor-title">新しい記録</h2>
+          <div class="editor-sub">— NEW ENTRY —</div>
+        </div>
+        <button class="icon-btn" id="btn-close-editor">×</button>
+      </div>
+
+      <div class="editor-grid">
+        <label class="field">
+          <span>店名</span>
+          <input type="text" id="f-store" placeholder="例：純喫茶 ロク" />
+        </label>
+        <label class="field">
+          <span>訪れた日</span>
+          <input type="date" id="f-date" />
+        </label>
+        <label class="field field-wide">
+          <span>食べたもの・飲んだもの</span>
+          <input type="text" id="f-menu" placeholder="例：クリームソーダ、ナポリタン、プリン" />
+        </label>
+        <label class="field field-wide">
+          <span>☕ おいしさ（1–5）</span>
+          <div class="rating" id="f-rating" data-value="4"></div>
+        </label>
+        <label class="field field-wide">
+          <span>メモ</span>
+          <textarea id="f-memo" rows="4" placeholder="店の雰囲気、席のこと、音楽、店主との会話、また来たい理由..."></textarea>
+        </label>
+        <div class="field field-wide">
+          <span>写真</span>
+          <input type="file" id="f-photo" accept="image/*" hidden />
+          <button type="button" class="photo-drop" id="photo-drop">
+            <div class="photo-drop-inner" id="photo-preview">
+              <div class="drop-icon" data-ill="camera"></div>
+              <div class="drop-text">タップして写真をえらぶ</div>
+              <div class="drop-sub">— TAP TO ADD PHOTO —</div>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <div class="editor-actions">
+        <button class="btn-ghost" id="btn-cancel-entry">やめる</button>
+        <button class="btn-primary" id="btn-save-entry">◆ この記録を綴じる ◆</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== STICKER PALETTE ====== -->
+  <div id="sticker-palette" class="sticker-palette" hidden>
+    <div class="palette-handle">
+      <span>◆ STICKERS ◆</span>
+      <button class="icon-btn small" id="btn-close-palette">×</button>
+    </div>
+    <div class="palette-grid" id="palette-grid"></div>
+    <p class="palette-hint">クリックで貼付／ドラッグで移動<br/>ダブルクリックで剥がす／ホイールで回転</p>
+  </div>
+
+  <!-- ====== SEARCH MODAL ====== -->
+  <div id="search-modal" class="modal" hidden>
+    <div class="modal-inner search-inner">
+      <div class="search-head">
+        <span class="drawer-dash">—</span>
+        <h2>お店を調べる</h2>
+        <span class="drawer-dash">—</span>
+      </div>
+      <p class="search-store" id="search-store-name">—</p>
+      <div class="search-links" id="search-links"></div>
+      <button class="btn-ghost" id="btn-close-search">とじる</button>
+    </div>
+  </div>
+
+  <!-- ====== FORTUNE MODAL (珈琲おみくじ) ====== -->
+  <div id="fortune-modal" class="modal fortune-modal-wrap" hidden>
+    <div class="fortune-modal">
+
+      <!-- Coin flip stage -->
+      <div class="fortune-coin-stage" id="fortune-coin-stage">
+        <div class="fortune-coin-3d" id="fortune-coin-3d">
+          <div class="coin-face coin-front">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none">
+              <circle cx="60" cy="60" r="56" fill="#c8a349" stroke="#8b6b2b" stroke-width="3"/>
+              <circle cx="60" cy="60" r="46" fill="none" stroke="#a08030" stroke-width="1.5"/>
+              <circle cx="60" cy="60" r="20" fill="none" stroke="#8b6b2b" stroke-width="2"/>
+              <text x="60" y="42" text-anchor="middle" font-family="serif" font-size="14" fill="#5a3800" font-weight="900">珈琲</text>
+              <text x="60" y="65" text-anchor="middle" font-family="serif" font-size="18" fill="#5a3800" font-weight="900">五</text>
+              <text x="60" y="82" text-anchor="middle" font-family="serif" font-size="14" fill="#5a3800" font-weight="900">円</text>
+              <text x="60" y="108" text-anchor="middle" font-family="serif" font-size="8" fill="#7a5020">KISSATEN ROKU</text>
+            </svg>
+          </div>
+          <div class="coin-face coin-back">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none">
+              <circle cx="60" cy="60" r="56" fill="#a08030" stroke="#8b6b2b" stroke-width="3"/>
+              <circle cx="60" cy="60" r="46" fill="none" stroke="#7a6020" stroke-width="1.5"/>
+              <text x="60" y="68" text-anchor="middle" font-family="serif" font-size="44" fill="#c8a349" font-weight="900">六</text>
+            </svg>
+          </div>
+        </div>
+        <p class="fortune-coin-hint" id="fortune-hint">コインを投げて運勢を占う</p>
+        <button class="fortune-throw-btn" id="btn-throw-coin">🪙 コインを投げる</button>
+      </div>
+
+      <!-- Fortune result -->
+      <div class="fortune-result" id="fortune-result" hidden>
+        <div class="fortune-scroll">
+          <div class="fortune-scroll-top">
+            <div class="fs-deco">— 珈琲占い —</div>
+          </div>
+          <div class="fortune-grade" id="fortune-grade">大吉</div>
+          <div class="fortune-text" id="fortune-text">今日は珈琲三杯のご縁あり</div>
+          <div class="fortune-sub-text" id="fortune-sub">一杯目はブラック、二杯目は砂糖少々、三杯目はミルク多めで。昭和の珈琲が縁を結ぶ。</div>
+          <div class="fortune-scroll-bot">
+            <div class="fs-seal">純喫茶ロク之印</div>
+          </div>
+        </div>
+        <button class="fortune-retry-btn" id="btn-fortune-retry">もう一度</button>
+      </div>
+
+      <button class="fortune-close-btn" id="btn-close-fortune">✕ とじる</button>
+    </div>
+  </div>
+
+  <!-- Save stamp overlay -->
+  <div class="save-stamp-overlay" id="save-stamp-overlay" hidden>
+    <div class="save-stamp-inner">
+      <div class="ss-top">VISITED</div>
+      <div class="ss-line"></div>
+      <div class="ss-main">記録済</div>
+      <div class="ss-line"></div>
+      <div class="ss-bot">純喫茶ロク</div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+  <script src="illustrations.js?v=22"></script>
+  <script src="app.js?v=22"></script>
+
+</body>
+</html>
